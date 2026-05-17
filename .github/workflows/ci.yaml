@@ -27,4 +27,4 @@ jobs:
 
       - name: Check if submit button exists
         run: |
-          grep "Zamów" index.html
+          grep 'type="submit"' index.html
